@@ -4,6 +4,8 @@ Reads invoices, receipts and purchase registers, checks them, and makes them sea
 Upload PDFs, scans, photos, Excel or CSV files and get structured, validated data back through
 a REST API and a web interface.
 
+**Walkthrough video:** https://drive.google.com/file/d/1jYft1fTqla4BGVoaNe4wTBRaiCIIpePm/view?usp=sharing
+
 ![Review screen](docs/screenshots/review.png)
 
 ## What it does
