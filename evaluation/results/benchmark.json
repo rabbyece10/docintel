@@ -1,0 +1,32 @@
+[
+  {
+    "type": "digital",
+    "pages": 1000,
+    "file_mb": 1.2,
+    "status": "completed",
+    "invoices_found": 1000,
+    "seconds": 9.8,
+    "pages_per_second": 102.3,
+    "peak_memory_mb": 206,
+    "step_seconds": {
+      "reading": 3.3,
+      "extracting": 2.4,
+      "validating": 3.7
+    }
+  },
+  {
+    "type": "scanned",
+    "pages": 1000,
+    "file_mb": 108.1,
+    "status": "needs_review",
+    "invoices_found": 1000,
+    "seconds": 371.9,
+    "pages_per_second": 2.7,
+    "peak_memory_mb": 896,
+    "step_seconds": {
+      "reading": 361.6,
+      "extracting": 3.6,
+      "validating": 6.3
+    }
+  }
+]

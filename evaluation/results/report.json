@@ -1,0 +1,770 @@
+{
+  "environment": {
+    "date": "2026-12-23 16:12 UTC",
+    "python": "3.13.17",
+    "system": "Windows AMD64, 14 CPU cores",
+    "ocr": "Tesseract 5.4.0.20240606",
+    "extraction_mode": "rules",
+    "llm": "none"
+  },
+  "groups": {
+    "all": {
+      "invoices_expected": 560,
+      "invoices_found": 560,
+      "field_accuracy": 0.9933035714285714,
+      "line_item_f1": 0.9902912621359223,
+      "invented_values": 0,
+      "wrong_values": 19,
+      "missed_values": 11,
+      "values_checked": 4480
+    },
+    "category:csv": {
+      "invoices_expected": 120,
+      "invoices_found": 120,
+      "field_accuracy": 1.0,
+      "line_item_f1": null,
+      "invented_values": 0,
+      "wrong_values": 0,
+      "missed_values": 0,
+      "values_checked": 960
+    },
+    "category:image": {
+      "invoices_expected": 72,
+      "invoices_found": 72,
+      "field_accuracy": 0.9600694444444444,
+      "line_item_f1": 0.9548133595284872,
+      "invented_values": 0,
+      "wrong_values": 13,
+      "missed_values": 10,
+      "values_checked": 576
+    },
+    "category:pdf_bundle": {
+      "invoices_expected": 60,
+      "invoices_found": 60,
+      "field_accuracy": 0.9979166666666667,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 1,
+      "missed_values": 0,
+      "values_checked": 480
+    },
+    "category:pdf_digital": {
+      "invoices_expected": 72,
+      "invoices_found": 72,
+      "field_accuracy": 0.9982638888888888,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 1,
+      "missed_values": 0,
+      "values_checked": 576
+    },
+    "category:pdf_multi_page": {
+      "invoices_expected": 6,
+      "invoices_found": 6,
+      "field_accuracy": 0.9791666666666666,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 1,
+      "missed_values": 0,
+      "values_checked": 48
+    },
+    "category:pdf_scanned": {
+      "invoices_expected": 18,
+      "invoices_found": 18,
+      "field_accuracy": 0.9722222222222222,
+      "line_item_f1": 0.9824561403508771,
+      "invented_values": 0,
+      "wrong_values": 3,
+      "missed_values": 1,
+      "values_checked": 144
+    },
+    "category:xls": {
+      "invoices_expected": 60,
+      "invoices_found": 60,
+      "field_accuracy": 1.0,
+      "line_item_f1": null,
+      "invented_values": 0,
+      "wrong_values": 0,
+      "missed_values": 0,
+      "values_checked": 480
+    },
+    "category:xlsx": {
+      "invoices_expected": 152,
+      "invoices_found": 152,
+      "field_accuracy": 1.0,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 0,
+      "missed_values": 0,
+      "values_checked": 1216
+    },
+    "digital:development": {
+      "invoices_expected": 69,
+      "invoices_found": 69,
+      "field_accuracy": 1.0,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 0,
+      "missed_values": 0,
+      "values_checked": 552
+    },
+    "digital:holdout": {
+      "invoices_expected": 69,
+      "invoices_found": 69,
+      "field_accuracy": 0.9945652173913043,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 3,
+      "missed_values": 0,
+      "values_checked": 552
+    },
+    "scan:development:good": {
+      "invoices_expected": 15,
+      "invoices_found": 15,
+      "field_accuracy": 0.95,
+      "line_item_f1": 0.98,
+      "invented_values": 0,
+      "wrong_values": 6,
+      "missed_values": 0,
+      "values_checked": 120
+    },
+    "scan:development:medium": {
+      "invoices_expected": 15,
+      "invoices_found": 15,
+      "field_accuracy": 0.975,
+      "line_item_f1": 0.9807692307692307,
+      "invented_values": 0,
+      "wrong_values": 2,
+      "missed_values": 1,
+      "values_checked": 120
+    },
+    "scan:development:poor": {
+      "invoices_expected": 15,
+      "invoices_found": 15,
+      "field_accuracy": 0.9666666666666667,
+      "line_item_f1": 0.9318181818181818,
+      "invented_values": 0,
+      "wrong_values": 2,
+      "missed_values": 2,
+      "values_checked": 120
+    },
+    "scan:good": {
+      "invoices_expected": 30,
+      "invoices_found": 30,
+      "field_accuracy": 0.9541666666666667,
+      "line_item_f1": 0.9680365296803652,
+      "invented_values": 0,
+      "wrong_values": 10,
+      "missed_values": 1,
+      "values_checked": 240
+    },
+    "scan:holdout:good": {
+      "invoices_expected": 15,
+      "invoices_found": 15,
+      "field_accuracy": 0.9583333333333334,
+      "line_item_f1": 0.957983193277311,
+      "invented_values": 0,
+      "wrong_values": 4,
+      "missed_values": 1,
+      "values_checked": 120
+    },
+    "scan:holdout:medium": {
+      "invoices_expected": 15,
+      "invoices_found": 15,
+      "field_accuracy": 0.9916666666666667,
+      "line_item_f1": 0.9818181818181818,
+      "invented_values": 0,
+      "wrong_values": 0,
+      "missed_values": 1,
+      "values_checked": 120
+    },
+    "scan:holdout:poor": {
+      "invoices_expected": 15,
+      "invoices_found": 15,
+      "field_accuracy": 0.9333333333333333,
+      "line_item_f1": 0.9215686274509803,
+      "invented_values": 0,
+      "wrong_values": 2,
+      "missed_values": 6,
+      "values_checked": 120
+    },
+    "scan:medium": {
+      "invoices_expected": 30,
+      "invoices_found": 30,
+      "field_accuracy": 0.9833333333333333,
+      "line_item_f1": 0.9813084112149533,
+      "invented_values": 0,
+      "wrong_values": 2,
+      "missed_values": 2,
+      "values_checked": 240
+    },
+    "scan:poor": {
+      "invoices_expected": 30,
+      "invoices_found": 30,
+      "field_accuracy": 0.95,
+      "line_item_f1": 0.9263157894736842,
+      "invented_values": 0,
+      "wrong_values": 4,
+      "missed_values": 8,
+      "values_checked": 240
+    },
+    "split:development": {
+      "invoices_expected": 114,
+      "invoices_found": 114,
+      "field_accuracy": 0.9857456140350878,
+      "line_item_f1": 0.9910071942446043,
+      "invented_values": 0,
+      "wrong_values": 10,
+      "missed_values": 3,
+      "values_checked": 912
+    },
+    "split:holdout": {
+      "invoices_expected": 114,
+      "invoices_found": 114,
+      "field_accuracy": 0.981359649122807,
+      "line_item_f1": 0.9865711727842436,
+      "invented_values": 0,
+      "wrong_values": 9,
+      "missed_values": 8,
+      "values_checked": 912
+    },
+    "split:spreadsheets": {
+      "invoices_expected": 332,
+      "invoices_found": 332,
+      "field_accuracy": 1.0,
+      "line_item_f1": 1.0,
+      "invented_values": 0,
+      "wrong_values": 0,
+      "missed_values": 0,
+      "values_checked": 2656
+    }
+  },
+  "fields": {
+    "invoice_number": {
+      "accuracy": 0.9696428571428571,
+      "correct": 531,
+      "correctly_empty": 12,
+      "wrong": 15,
+      "missed": 2
+    },
+    "invoice_date": {
+      "accuracy": 0.9892857142857143,
+      "correct": 510,
+      "correctly_empty": 44,
+      "wrong": 4,
+      "missed": 2
+    },
+    "supplier_name": {
+      "accuracy": 1.0,
+      "correct": 560
+    },
+    "customer_name": {
+      "accuracy": 0.9964285714285714,
+      "correct": 505,
+      "correctly_empty": 53,
+      "missed": 2
+    },
+    "currency": {
+      "accuracy": 1.0,
+      "correct": 560
+    },
+    "subtotal": {
+      "accuracy": 0.9964285714285714,
+      "correct": 524,
+      "correctly_empty": 34,
+      "missed": 2
+    },
+    "tax": {
+      "accuracy": 0.9964285714285714,
+      "correct": 524,
+      "correctly_empty": 34,
+      "missed": 2
+    },
+    "total": {
+      "accuracy": 0.9982142857142857,
+      "correct": 559,
+      "missed": 1
+    }
+  },
+  "documents": {
+    "readable": 178,
+    "succeeded": 178,
+    "failed": 0,
+    "success_rate": 1.0,
+    "failure_rate": 0.0,
+    "failed_files": [],
+    "broken": 8,
+    "broken_reported_correctly": 8,
+    "broken_files": [
+      {
+        "file": "locked.pdf",
+        "expected": "encrypted_pdf",
+        "code": "encrypted_pdf"
+      },
+      {
+        "file": "damaged.pdf",
+        "expected": "corrupted_file",
+        "code": "corrupted_file"
+      },
+      {
+        "file": "truncated.jpg",
+        "expected": "corrupted_file",
+        "code": "corrupted_file"
+      },
+      {
+        "file": "damaged.png",
+        "expected": "corrupted_file",
+        "code": "corrupted_file"
+      },
+      {
+        "file": "truncated.xlsx",
+        "expected": "unsupported_type",
+        "code": "unsupported_type"
+      },
+      {
+        "file": "renamed_program.pdf",
+        "expected": "unsupported_type",
+        "code": "unsupported_type"
+      },
+      {
+        "file": "empty.csv",
+        "expected": "empty_file",
+        "code": "empty_file"
+      },
+      {
+        "file": "blank_rows.csv",
+        "expected": "empty_file",
+        "code": "empty_file"
+      }
+    ]
+  },
+  "timing": {
+    "csv": {
+      "files": 6,
+      "pages": 6,
+      "median_seconds": 0.16385299997637048,
+      "p95_seconds": 0.1696152000222355,
+      "pages_per_second": 6.2321649725251484
+    },
+    "image": {
+      "files": 54,
+      "pages": 72,
+      "median_seconds": 1.4275885499664582,
+      "p95_seconds": 1.7902271000202745,
+      "pages_per_second": 0.9114925769421942
+    },
+    "pdf_bundle": {
+      "files": 6,
+      "pages": 66,
+      "median_seconds": 0.20071965001989156,
+      "p95_seconds": 0.21566180000081658,
+      "pages_per_second": 55.158709990817385
+    },
+    "pdf_digital": {
+      "files": 72,
+      "pages": 72,
+      "median_seconds": 0.08645414997590706,
+      "p95_seconds": 0.09672090003732592,
+      "pages_per_second": 10.359690319470117
+    },
+    "pdf_multi_page": {
+      "files": 6,
+      "pages": 11,
+      "median_seconds": 0.1325840000063181,
+      "p95_seconds": 0.29556400002911687,
+      "pages_per_second": 11.571177626690321
+    },
+    "pdf_scanned": {
+      "files": 18,
+      "pages": 18,
+      "median_seconds": 1.4606117500225082,
+      "p95_seconds": 1.9185389000922441,
+      "pages_per_second": 0.6776251885928978
+    },
+    "xls": {
+      "files": 4,
+      "pages": 8,
+      "median_seconds": 0.18351800000527874,
+      "p95_seconds": 0.1968763000331819,
+      "pages_per_second": 10.929034906890962
+    },
+    "xlsx": {
+      "files": 12,
+      "pages": 20,
+      "median_seconds": 0.16727749997517094,
+      "p95_seconds": 0.19985760003328323,
+      "pages_per_second": 11.001389971594406
+    }
+  },
+  "review": {
+    "flagged": 240,
+    "accepted_correct": 317,
+    "accepted": 320,
+    "good": 340,
+    "good_but_flagged": 23
+  },
+  "defects": {
+    "missing_customer": {
+      "total": 53,
+      "caught": 53
+    },
+    "missing_date": {
+      "total": 44,
+      "caught": 44
+    },
+    "missing_number": {
+      "total": 12,
+      "caught": 12
+    },
+    "missing_tax_lines": {
+      "total": 34,
+      "caught": 34
+    },
+    "wrong_line": {
+      "total": 14,
+      "caught": 14
+    },
+    "wrong_total": {
+      "total": 37,
+      "caught": 37
+    }
+  },
+  "mistakes": [
+    {
+      "file": "development_classic_good.pdf",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/9483",
+      "found": "S1/26/9483",
+      "flagged": true
+    },
+    {
+      "file": "development_classic_good.tiff",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "1 rows",
+      "found": "1 rows, 0 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "development_classic_good.tiff",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/8694",
+      "found": "S1/26/8694",
+      "flagged": true
+    },
+    {
+      "file": "development_classic_medium.pdf",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/6182",
+      "found": "S1/26/6182",
+      "flagged": true
+    },
+    {
+      "file": "development_classic_medium.tiff",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "NOR50648",
+      "found": "NORS0648",
+      "flagged": true
+    },
+    {
+      "file": "development_classic_poor.jpg",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/25/2055",
+      "found": "S1/25/2055",
+      "flagged": true
+    },
+    {
+      "file": "development_classic_poor.tiff",
+      "field": "tax",
+      "outcome": "missed",
+      "expected": "5272.93",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "development_classic_poor.tiff",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "5 rows",
+      "found": "5 rows, 3 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "development_labelled_good.jpg",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/5833",
+      "found": "S1/26/5833",
+      "flagged": true
+    },
+    {
+      "file": "development_labelled_good.png",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/25/4135",
+      "found": "S1/25/4135",
+      "flagged": true
+    },
+    {
+      "file": "development_labelled_good.tiff",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/25/2056",
+      "found": "S1/25/2056",
+      "flagged": true
+    },
+    {
+      "file": "development_labelled_medium.png",
+      "field": "invoice_number",
+      "outcome": "missed",
+      "expected": "55352",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "development_labelled_medium.png",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "4 rows",
+      "found": "4 rows, 3 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "development_labelled_poor.jpg",
+      "field": "invoice_number",
+      "outcome": "missed",
+      "expected": "ORC28640",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "development_compact_good.jpg",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/710",
+      "found": "S1/26/710",
+      "flagged": true
+    },
+    {
+      "file": "development_compact_poor.png",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/25/8660",
+      "found": "S1/25/8660",
+      "flagged": true
+    },
+    {
+      "file": "development_compact_poor.tiff",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "3 rows",
+      "found": "3 rows, 2 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_02.pdf",
+      "field": "invoice_date",
+      "outcome": "wrong",
+      "expected": "2025-01-04",
+      "found": "2025-04-01",
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_long.pdf",
+      "field": "invoice_date",
+      "outcome": "wrong",
+      "expected": "2025-06-05",
+      "found": "2025-05-06",
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_bundle.pdf",
+      "field": "invoice_date",
+      "outcome": "wrong",
+      "expected": "2026-03-06",
+      "found": "2026-06-03",
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_good.pdf",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/3667",
+      "found": "S1/26/3667",
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_good.jpg",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/8719",
+      "found": "S1/26/8719",
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_good.png",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/25/9360",
+      "found": "S1/25/9360",
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_good.png",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "6 rows",
+      "found": "6 rows, 5 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_medium.pdf",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "4 rows",
+      "found": "4 rows, 3 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_medium.tiff",
+      "field": "subtotal",
+      "outcome": "missed",
+      "expected": "5351.92",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_poor.jpg",
+      "field": "customer_name",
+      "outcome": "missed",
+      "expected": "Meridian Holdings Ltd",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_ledger_poor.png",
+      "field": "invoice_date",
+      "outcome": "wrong",
+      "expected": "2025-07-11",
+      "found": "2025-07-14",
+      "flagged": false
+    },
+    {
+      "file": "holdout_ledger_poor.tiff",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "5 rows",
+      "found": "5 rows, 4 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "holdout_studio_good.tiff",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/25/1539",
+      "found": "S1/25/1539",
+      "flagged": true
+    },
+    {
+      "file": "holdout_studio_poor.png",
+      "field": "invoice_date",
+      "outcome": "missed",
+      "expected": "2026-08-02",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_studio_poor.tiff",
+      "field": "invoice_number",
+      "outcome": "wrong",
+      "expected": "SI/26/5921",
+      "found": "S1/26/5921",
+      "flagged": true
+    },
+    {
+      "file": "holdout_studio_poor.tiff",
+      "field": "invoice_date",
+      "outcome": "missed",
+      "expected": "2026-04-25",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_studio_poor.tiff",
+      "field": "tax",
+      "outcome": "missed",
+      "expected": "12706.57",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_studio_poor.tiff",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "6 rows",
+      "found": "6 rows, 5 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_good.png",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "5 rows",
+      "found": "5 rows, 4 fully correct",
+      "flagged": false
+    },
+    {
+      "file": "holdout_receipt_good.tiff",
+      "field": "total",
+      "outcome": "missed",
+      "expected": "23466.96",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_good.tiff",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "4 rows",
+      "found": "3 rows, 3 fully correct",
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_poor.pdf",
+      "field": "subtotal",
+      "outcome": "missed",
+      "expected": "21505.67",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_poor.jpg",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "5 rows",
+      "found": "5 rows, 4 fully correct",
+      "flagged": false
+    },
+    {
+      "file": "holdout_receipt_poor.png",
+      "field": "customer_name",
+      "outcome": "missed",
+      "expected": "Anwar Brothers Trading",
+      "found": null,
+      "flagged": true
+    },
+    {
+      "file": "holdout_receipt_poor.png",
+      "field": "line_items",
+      "outcome": "wrong",
+      "expected": "1 rows",
+      "found": "1 rows, 0 fully correct",
+      "flagged": true
+    }
+  ]
+}
