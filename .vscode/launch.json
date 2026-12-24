@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "API",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--port", "8000"],
+      "cwd": "${workspaceFolder}/backend"
+    },
+    {
+      "name": "Frontend",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}/frontend"
+    },
+    {
+      "name": "Evaluation",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "evaluation.evaluate",
+      "cwd": "${workspaceFolder}"
+    }
+  ],
+  "compounds": [
+    { "name": "API and frontend", "configurations": ["API", "Frontend"], "stopAll": true }
+  ]
+}

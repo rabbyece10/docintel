@@ -1,0 +1,19 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+backend/data/
+evaluation/dataset/
+
+node_modules/
+frontend/dist/
+*.log
+.DS_Store
+
+LEARNING GUIDE.md
+Ai Engineer Task 1.3.pdf
