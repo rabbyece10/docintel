@@ -1,0 +1,32 @@
+# API
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+python-multipart==0.0.37
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Database and queue
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.10
+pgvector==0.5.1
+celery==5.7.0
+redis==8.2.1
+
+# Document processing
+pypdfium2==5.16.0
+pytesseract==0.3.13
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+numpy==2.5.5
+openpyxl==3.1.5
+xlrd==2.0.2
+defusedxml==0.7.1
+
+# Extraction and search
+python-dateutil==2.9.0.post0
+RapidFuzz==4.0.1
+anthropic==2.25.0
+openai==3.76.1
+wordllama==0.4.0.post1
+tokenizers==0.23.3  # wordllama 0.4 is not compatible with tokenizers 1.x

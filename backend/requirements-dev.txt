@@ -1,0 +1,12 @@
+-r requirements.txt
+
+pytest==9.2.0
+pytest-cov==7.1.0
+httpx==0.29.0
+ruff==0.17.8
+
+# Used to generate test files and the evaluation dataset
+reportlab==5.2.0
+xlwt==1.3.0
+pypdf==7.4.2
+psutil==7.2.2

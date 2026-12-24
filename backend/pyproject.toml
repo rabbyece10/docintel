@@ -1,0 +1,35 @@
+[project]
+name = "docintel"
+version = "1.0.0"
+description = "AI-powered document intelligence for invoices, receipts and spreadsheets"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+    "RUF001", "RUF002", "RUF003",  # currency symbols and dashes are intentional
+    "SIM905",  # a split string is easier to read than a long list of codes
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "evaluation", "tests"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.File", "fastapi.Query"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", ".."]
+addopts = "-ra"
+markers = [
+    "ocr: runs the real Tesseract binary",
+    "postgres: needs TEST_POSTGRES_URL to point at a PostgreSQL with pgvector",
+]
+
+[tool.coverage.run]
+source = ["app"]
+branch = true
